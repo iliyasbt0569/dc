@@ -26,606 +26,580 @@ document.body.appendChild(highlightDisplay);
 
 
 const testData = `
-<question> Көрсетілген жобалардың қайсысы Django жобасына жатады?
-<variantright> Quora
-<question> Көрсетілгендердің қайсысы пішін өрісіне жатпайды?
-<variantright> FileNameField
-<question> IPDB-де қай пернені басу, сіздің қай жерде екеніңізді білдіреді?
-<variantright> l
-<question> Django ресми түрде қай дерекқорға қолдау көрсетпейді?
-<variantright> MongoDB 
-<question> Django-да әзірлеу үшін дерекқордың қайсысы қолданылатынын көрсетіңіз:
-<variantright> SQLite
-<question> Django жобасы үшін жұмыс дерекқоры ретінде пайдалану үшін қай дерекқор ұсынылатындығын көрсетіңіз:
-<variantright> PostgreSQL
-<question> Төменде көрсетілгендердің қайсысы стандартты веб 2.0 мүмкіндіктері емес?
-<variantright> Достар желісі
-<question> Django үшін дерекқордың қайсысы әдепкі дерекқор екенін көрсетіңіз:
-<variantright> SQLite
-<question> Әзірлеу сервері үшін қай порт әдепкі порт екенін көрсетіңіз:
-<variantright> 8000
-<question> Әзірлеу сервері үшін қай порт әдепкі порт емес екенін көрсетіңіз:
-<variantright> 600
-<question> Барлық қосылған клиенттермен өзара әрекеттесетін және оларға қажетті деректерді беретін есептеу құралы?
-<variantright> Сервер
-<question> Django-да әзірлеу дерекқордың қайсысы қолданылатынын көрсетіңіз:
-<variantright> SQLite
-<question> Django жобасы үшін жұмыс дерекқоры ретінде пайдалану үшін дерекқордың қайсысы ұсынылатындығын көрсетіңіз:
-<variantright> PostgreSQL
-<question> Django-ны іске қосу үшін Python-ның ең төменгі нұсқасы қандай?
-<variantright> 2.7
-<question> Django-ны іске қосу үшін pip-тің ең төменгі нұсқасы қандай?
-<variantright> 1.3
-<question> django-admin.py командасының мақсаты қандай?
-<variantright> жаңа жобаны құру
-<question> Қай коллекция қайталанатын элементтерге жол бермейді?
-<variantright> SET
-<question> Жобаны басқару үшін стандартты жоба құрылымының қай файлы қызмет етеді?
-<variantright> manage.py
-<question> Жобаның стандартты құрылымының қай файлы жоба параметрлерін сақтауға қызмет етеді?
-<variantright> settings.py
-<question> _init_.py файлдың мақсатын көрсетіңіз:
-<variantright> модуль пакеті екеніндігі жөніндегі Django нұсқаулығы
-<question> urls.py файлдың мақсатын көрсетіңіз:
-<variantright> URL мекенжайын көрсету
-<question> manage.py файлдың мақсатын көрсетіңіз:
-<variantright> жобаны басқару
-<question> Төмендегі міндеттердің қайсысы жоба менеджерлерінің міндеттеріне жатпайды?
-<variantright> жобаны орнату
-<question> pip install командасы қандай әрекетті орындайды?
-<variantright> пакетті орнату
-<question> pip uninstall командасы қандай әрекетті орындайды?
-<variantright> пакетті жою
-<question> Төменде көрсетілген ережелердің қайсысы пакеттерді атауға жатпайды?
-<variantright> таңба-сандарды пайдалану
-<question> public емес әдістер мен айнымалылар үшін бірінші таңба қандай символ болуы керек?
-<variantright> төменгі астын сызу
-<question> Төменде көрсетілген кітапханалардың қайсысы from ... import *. конструкциясы көмегімен импортталады?
-<variantright> үшінші тарап кітапханалары
-<question> Басқару тақталарының қайсысы Sql сұрауларын көрсетеді?
-<variantright> SqlPath
-<question> Төменде көрсетілген кітапханалардың қайсысы from ... import. конструкциясы көмегімен импортталады?
-<variantright> ерекше кітапханалар
-<question> git init командасы қандай әрекетті орындайды:
-<variantright> репозиторий жасайды
-<question> git branch командасы қандай әрекетті орындайды:
-<variantright> тармақтар жасайды
-<question> Қос бос жол не үшін қолданылады:
-<variantright> класты анықтау
-<question> Бір бос жол не үшін қолданылады:
-<variantright> функцияларды класс ішінде бөлу
-<question> Циклды тоқтату үшін қандай оператор қолданылады?
-<variantright> break
-<question> Тармақты, аралық аймаққа қандай команда орналастырады?
-<variantright> git commit
-<question> Тармақты қай команда жасайды
-<variantright> git branch
-<question> Репозиторийді қай команда жасайды?
-<variantright> git init
-<question> Bootstrap каркасындағы бағандардың дұрыс стандартты орналасуын көрсетіңіз:
-<variantright> 2-8-2
-<question> Python файлдары үшін қай кеңейтім дұрыс?
-<variantright> .py
-<question> Python-да функцияны қалай құруға болады?
-<variantright> def myFunction():
-<question> id = models.AutoField(primary_key=True) жол нені анықтайды?
-<variantright> өрісті автотолтыру
-<question> Төменде көрсетілгендердің қайсысы модель өрісі емес?
-<variantright> DateField
-<question> Жоғарғы регистрдегі жолды қайтару үшін қандай әдісті қолдануға болады?
-<variantright> upper()
-<question> Python-да if мәлімдемесін жазуды қалай бастауға болады?
-<variantright> if x>y
-<question> $ символы тұрақты өрнектерде нені білдіреді?
-<variantright> жолдың соңы
-<question> Тұрақты тіркестерде ^ таңбасы нені білдіреді?
-<variantright> жолдың басы
-<question> Контейнерді толтыру мөлшерін көрсетіңіз:
-<variantright> 15 px
-<question> Теріс жол шегінісінің өлшемін көрсетіңіз:
-<variantright> 15 px
-<question> Пайдаланушының әкімші екенін сақтау үшін қандай өріс қажет?
-<variantright> BooleanField
-<question> Пайдаланушының әрекет күйін сақтау үшін өрістің қандай түрі қажет?
-<variantright> BooleanField
-<question> Пайдаланушының электрондық поштасын сақтау үшін қандай өріс қажет?
-<variantright> EmailField
-<question> Твитті енгізу үшін виджеттің қай түрін өріске сәйкестендіру керек?
-<variantright> Hiddenlnput
-<question> Көрсетілгендердің қайсысы форма өрісі емес?
-<variantright> FileNameField
-<question> Жасырын енгізу өрісін құру үшін, виджет түрлерінің қайсысы қолданылады?
-<variantright> Hiddenlnput
-<question> Пішіндер кітапханасы қандай тапсырманы өңдемейді?
-<variantright> пішін скриптін орындау
-<question> URL(r'^hashTag/(\w+) / $', HashTagCloud.as_view()), сілтейді?
-<variantright> тегтер бұлтына
-<question> Хэштег атауын сақтау үшін пішін өрісінің қандай түрі қажет?
-<variantright> CharField
-<question> Келесі операторлардың қайсысы ең жоғары басымдыққа ие?
-<variantright> *
-<question> Рекурсивті функцияға қатысты нұсқалардың қайсысы дұрыс?
-<variantright> рекурсивті функция кодты жеңілдету үшін қолданылады.
-<question> Төмендегі әдістердің қайсысы анимация жасау әдісі емес?
-<variantright> hide()
-<question> Төмендегі әдістердің қайсысы негізгі анимация жасау әдісі болып табылады?
-<variantright> slideUP()
-<question> Төмендегі әдістердің қайсысы элементті жасыру әдісі болып табылады?
-<variantright> hide()
-<question> Іздеу сұрауына дәл сәйкестік үшін қандай оператор қолданылады?
-<variantright> exact
-<question> Белгілі бір әріптен басталатын нәтиженің іздеу сұрауына сәйкес келу үшін қандай оператор қолданылады?
-<variantright> StartsWith
-<question> Егер өріс аргументтің мәнінен үлкен болса, қандай оператор қолданылады?
-<variantright> gt
-<question> Төменде көрсетілген технологиялардың қайсысы AJAX құрамына кірмейді?
-<variantright> PHP
-<question> query = forms.CharField(…) форманы қандай түрде береді?
-<variantright> таңба
-<question> Төменде айтылғандардың қайсысы AJAX фреймворкы емес?
-<variantright> Ruby
-<question> Төменде көрсетілгендердің қайсысы logging модуліне кіреді?
-<variantright> өңдеушілер
-<question> Төмендегі әрекеттердің қайсысы ng-model директивасына жатады?
-<variantright> HTML элементтерін HTML формаларына байланыстыру
-<question> ng-repeat директивасы қандай алгоритмдік конструкцияны сипаттайды?
-<variantright> Цикл
-<question> Төмендегі ерекшеліктердің қайсысы AngularJS-ке жатады?
-<variantright> екі жақты байланыстыру
-<question> ElasticSearch серверін іске қосу үшін қандай порт қажет?
-<variantright> 9200
-<question> Сұралған URL мекен-жайы болмаған кезде шаблондардың қайсысы пайда болады?
-<variantright> 404.html
-<question> Ішкі сервер қатесі пайда болған кезде шаблондардың қайсысы пайда болады?
-<variantright> 500.html
-<question> pem файлы үшін қандай рұқсат қажет?
-<variantright> 400
-<question> Қай портта SSH қосылады?
-<variantright> 22
-<question> HTTP қай портта жұмыс істейді?
-<variantright> 80
-<question> IPDB-де қай пернені басу, келесі элементке көшуді білдіреді?
-<variantright> n
-<question> IPDB-де қандай пернені басу, жалғастыру дегенді білдіреді?
-<variantright> c
-<question> Әкімші тақталарының қайсысы кэш-нысаны нәтижелерін көрсетеді?
-<variantright> CachePath
-<question> Басқару тақталарының қайсысы қайта бағыттау бетін көрсетеді?
-<variantright> RedirectPath
-<question> Басқару тақталарының қайсысы сигналдар мен олардың дәлелдері және алушылардың тізімін көрсетеді?
-<variantright> SignalPath
-<question> Әкімші тақталарының қайсысы негізгі ақпаратты көрсетеді?
-<variantright> VersionlPath
-<question> Әкімші панелінің қайсысы HTTP сұраулары мен жауаптарының тақырыптарын және WSGI ортасының айнымалыларын көрсетеді?
-<variantright> Path
-<question> Басқару тақталарының қайсысы фреймворктің айнымалы мәндерін көрсетеді?
-<variantright> TimerPath
-<question> Төменде көрсетілген кітапханалардың қайсысы import *. конструкциясы көмегімен импортталады?
-<variantright> жүйелік кітапханалар
-<question> Басқару тақталарының қайсысы журнал хабарламаларын көрсетеді?
-<variantright> LoggingPath
-<question> Python мұрагер ретінде алынған бағдарламаны көрсетіңіз?
-<variantright> ABC
-<question> Әкімші тақталарының қайсысы қолданылатын шаблондарды көрсетеді?
-<variantright> TemplatePath
-<question> Қандай коллекция реттелген, өзгертілетін және элементтердің қайталануына мүмкіндік береді?
-<variantright> LIST
-<question> Басқару тақталарының қайсысы қайта бағыттау бетін көрсетеді?
-<variantright> RedirectPath
-<question> Төменде айтылғандардың қайсысы AJAX фреймворкы емес?
-<variantright> Python
-<question> Logging модулі жасаған есеп файлдарын басқаруға арналған функциялардың қайсысы ең минималды үлес деңгейін білдіреді?
-<variantright> info()
-<question> Logging модулі жасаған төменде келтірілген есеп файлдарын басқаруға арналған функциялардың қайсысы максималды үлес деңгейін білдіреді?
-<variantright> error()
-<question> Logging модулі жасаған есеп файлдарының қайсысы ескерту болып табылады?
-<variantright> warning_message ()
-<question> Қателерді түзету кезінде Logging модулі жасаған есеп файлдарын басқаруға арналған функциялардың қайсысы қолданылады?
-<variantright> debug()
-<question> Logging модулі жасаған есеп файлдарын басқаруға арналған функциялардың қайсысы кейбір функциялардың орындалуын тоқтатуға болатындығын ескерту үшін қолданылады?
-<variantright> warning()
-<question> Қалыпты жағдайда есеп файлын құру үшін Logging модулі жасаған есеп файлдарын басқару функцияларының қайсысы қолданылады?
-<variantright> info()
-<question> TASTYPIE_DATETIME_FORMATTING мәнінің қайсысы стандартты емес?
-<variantright> xd-2000
-<question> TASTYPIE_DATETIME_FORMATTING мәнінің қайсысы стандартты емес?
-<variantright> iso-8601-strict
-<question> REST ішіндегі POST сұранысы не істейді?
-<variantright> пайдаланушының деректерін жібереді
-<question> REST сұрауын көрсетіңіз?
-<variantright> GET
-<question> REST сұрауларына қайсысы тән емес?
-<variantright> ROLL
-<question> REST ішіндегі GET сұранысы не істейді?
-<variantright> пайдаланушы деректерін алады
-<question> REST ішіндегі DELETE сұранысы не істейді?
-<variantright> пайдаланушы жазбасын жояды
-<question> Әлеуметтік аутентификация қатесі болған кезде төмендегі URL-дің қайсысы жұмыс істейді?
-<variantright> social_auth_login_error_url
-<question> Әлеуметтік аутентификация кезінде сәтті кірген жағдайда URL-дің қайсысы жұмыс істейді?
-<variantright> social_auth_login_url
-<question> TASTYPIE_DEFAULT_FORMATS-ы әдепкі келісім бойынша қай форматты қабылдайды?
-<variantright> json
-<question> MongoDB-де пайдаланушының электрондық поштасын сақтау үшін қандай өріс қажет?
-<variantright> EmailField
-<question> Төменде көрсетілгендердің қайсысы өзгермелі нүкте санын сақтайтын MongoDB моделінің өрісі болып табылады?
-<variantright> DecimalField
-<question> Көшу жолдарының қайсысы модельдік индекстер жиынтығын өзгертеді?
-<variantright> AltelndexTogether
-<question> 2015 жылдың 25 қазанына арналған humanize ішкі фреймворктың natural day сүзгісі қандай күндерді қайтарады?
-<variantright> 23, 24, 25 қазан
-<question> Аутентификация жүйесінің негізі болып табылатын ішкі фреймворкты көрсетіңіз?
-<variantright> auth
-<question> TestСase класының қай әдісі true мәнін күтеді?
-<variantright> assertTrue
-<question> Client () класының қай әдісі үлгіні қайтарады?
-<variantright> template
-<question> ng-repeat директивасы не үшін пайдаланылмайды?
-<variantright> мәндерді іріктеу
-<question> Индекс негізгі экземплярдың қай көшірмесінде болатындығын қандай параметр сипаттайды?
-<variantright> Replicas
-<question> Қандай параметр индекстің қанша экземплярды қамтитынын сипаттайды?
-<variantright> Shards
-<question> ElasticSearch-тің бәсекелестік артықшылығы неде?
-<variantright> нақты уақыттағы деректерді толық талдау
-<question> Пайдаланушы өзара әрекеттесетін көріністе пайдаланушыға көрсетілетін деректер – бұл?
-<variantright> Директива
-<question> Модель сақталатын контекст – бұл?
-<variantright> Модель
-<question> AngularJS қосымшасын анықтау үшін директивалардың қайсысы қолданылады?
-<variantright> ng-app
-<question> git merge командасы қандай әрекетті орындайды?
-<variantright> тармақтарды біріктіреді
-<question> Көшу жолдарының қайсысы қолданыстағы модельге өріс қосады?
-<variantright> AddField
-<question> Деректер базасының қайсысында конфликтілерді шешудің автоматты жүйесі бар?
-<variantright> CouchDB
-<question> 2000000 санына арналған humanize кіші фреймворк Int word сүзгісі қандай нәтиже береді?
-<variantright> 2,0 млн
-<question> Фреймворктардың қайсысы Django сессиясының фреймворкы болып табылады?
-<variantright> sessions
-<question> Testcase класының қай әдісі екі мәннің тең екенін күтеді?
-<variantright> assertEqual
-<question> Client () класының қай әдісі беттің жауап денесін қайтарады?
-<variantright> content
-<question> Client () класының қай әдісі HTTP жауап күйін қайтарады?
-<variantright> status_code
-<question> Деректер базасы кестесінде кэштің қандай түрі сақталады?
-<variantright> деректер базасын кэштеу
-<question> Параметрлердің қайсысы шақыру сілтемесін жібереді?
-<variantright> link
-<question> Пайдаланушыны оқитын есептегішті сақтау үшін қандай өріс қажет?
-<variantright> IntegerField
-<question> urls.py файлындағы url жолы (r'^search/hashTag$',SearchHashTag.as_view())) нені білдіреді?
-<variantright> хэштегті іздеу бетіне сілтеме
-<question> models.DateTimeField жолы қандай өріс түрін анықтайды:
-<variantright> күні-уақыты
-<question> python manage.py syncdb командасы не үшін қолданылады?
-<variantright> жобаның дерекқорын синхрондау
-<question> HTML парағындағы динамикалық элементті қай әдіс қосады?
-<variantright> before()
-<question> Қай әдіс HTML парағындағы динамикалық элементті жояды:
-<variantright> remove()
-<question> Төмендегі әдістердің қайсысы тармақты айналып өту кезінде ағымдағы таңдалған элементтің барлық мұрагерлерін қайтарады?
-<variantright> children()
-<question> Индекс қандай деректерден тұратынын қай параметр сипаттайды?
-<variantright> Mappings
-<question> Model директиваларының қайсысы HTML басқару элементтерінің мәнін AngularJS қосымшасына байланыстырады?
-<variantright> ng-model 
-<question> AngularJS-тің html-дегі көрінісіне қосымшалар қандай директивасы қосады?
-<variantright> data.ng-bind
-<question> Пайдаланушының әрекет күйін сақтау үшін өрістің қандай түрі қажет?
-<variantright> BooleanField
-<question> Берілген форматтардың қайсысы әдепкі бойынша TASTYPIE_DEFAULT_FORMATS қабылдамайды?
-<variantright> css
-<question> Әлеуметтік аутентификация сәтті болған кезде төмендегі URL мекенжайларының қайсысы жұмыс істейді?
-<variantright> social_auth_login_url
-<question> MongoDB-де пайдаланушы мәртебесін сақтау үшін қандай өріс қажет?
-<variantright> BooleanField
-<question> Төмендегі мәліметтер базасының қайсысы ресми түрде Django қолдайтын мәліметтер базасы емес?
-<variantright> MongoDB
-<question> Төмендегі командалардың қайсысы көшу сұрауын қайтарады?
-<variantright> sqlmigrate
-<question> 2015 жылдың 7 мамырына арналған humanize ішкі фреймворктың natural day сүзгісі қандай күндерді қайтарады?
-<variantright> 6, 7, 8 мамыр
-<question> Директивалардың қайсысы қолданба деректерін AngularJS-тегі html көрінісіне байланыстырады?
-<variantright> data.ng-bind
-<question> Негізгі бизнес логика түсінігі – бұл?
-<variantright> Контроллер
-<question> Google Application Engine-нің ерекшелігі неде?
-<variantright> Сенімділік
-<question> OpenShift-тің ерекшелігі неде?
-<variantright> open source
-<question> Google Compute Engine-нің ерекшелігі неде?
-<variantright> сенімділік
-<question> Жұмыс дерекқоры ретінде қай дерекқорды таңдау керек?
-<variantright> Postgresql
-<question> Apache серверінің конфигурация файлы параметрлерінің қайсысында wsgi.py жоба файлы сақталады?
-<variantright> WSGIScriptAlias
-<question> urls.py файлында {'', include('social.apps.django_app.urls', namespace='social')) url жолы нені білдіреді?
-<variantright> әлеуметтік авторизация бетіне сілтеме
-<question> Django үшін мәліметтер базасының қайсысы әдепкі база болып табылады?
-<variantright> SQLite
-<question> email = models.EmailField('email address', unique=True) жолы нені қамтиды?
-<variantright> өрісте электрондық пошта мекенжайы бар
-<question> Қолданыстағы дерекқорлардың қайсысы, серверлік деректер құрылымындағы артықшылыққа ие?
-<variantright> Redis
-<question> Қолданыстағы дерекқорлардың қайсысы ретінде динамикалық схема артықшылығына ие болады?
-<variantright> MongoDB
-<question> Деректер базасының қайсысы open-source болып табылады??
-<variantright> MYSQL
-<question> Осы командалардың қайсысы көшу сұрауын дайындайды?
-<variantright> makemigrations
-<question> Көшу жауаптарының қайсысы қолданыстағы модельдегі өрісті жояды?
-<variantright> RemoveField
-<question> Деректер базасының қайсысы кэш ретінде пайдалану ерекшелігіне ие?
-<variantright> Redis
-<question> Деректер базасының қайсысының кеңейтілген сұраныстарды қолдау ерекшелігіне ие?
-<variantright> PostgreSql
-<question> Деректер базасының қайсысында сегментация ерекшелігі бар?
-<variantright> MySql
-<question> Дерекқордың қайсысынында репликациялық жеңілдік ерекшелігі бар?
-<variantright> CouchDB
-<question> Хабарлама жіберу, деректер моделі үшін міндетті өріс болып есептеледі?
-<variantright> алушы
-<question> Деректер моделі үшін, хабарлама жіберу міндеттелген?
-<variantright> хабарлама денесіне
-<question> Ішкі фрейморктің қайсысы арна генерациясының негізі болып табылады?
-<variantright> sindication
-<question> if user Following.followers.filter(username=request.user.username).exists коды қандай функцияны орындайды?
-<variantright> оқырман есімінің сұрау салынған есімге сәйкестігін тексеру
-<question> Электрондық поштаны шақырған немесе жіберген адамның электрондық пошта мекенжайын беру параметрі?
-<variantright> sender_email
-<question> Кэштің қандай түрі үшін деректер процесс жадында сақталады?
-<variantright> қарапайым кэштеу
-<question> Кэштің қандай түрі үшін деректер сыртқы жадта сақталады?
-<variantright> файлды кэштеу
-<question> Gettext әдісі қандай нысандарды аудару кезінде қолданылады?
-<variantright> Үлгілер
-<question> Getlazy әдісі қандай нысандарды аудару кезінде қолданылады?
-<variantright> Көріністер
-<question> Trans тегі қандай нысандарды ауыстыру кезінде қолданылады?
-<variantright> модельдер
-<question> Testcase класының қай әдісі екі мәннің тең емес екенін күтеді?
-<variantright> assertEqual
-<question> Шақыру үлгісі үшін не қажет емес?
-<variantright> туылған күні
-<question> Төменде көрсетілгендердің қайсысы flatpages қосымшасын сақтамайды?
-<variantright> пайдаланушының іздеу нәтижесі
-<question> List_display кортеж атрибуты ordering өрісінде не үшін пайдаланылады?
-<variantright> бет тізіміндегі нысандарды реттестіру үшін
-<question> List_display атрибут кортежінде search_fields өрісінің атқаратын қызметі?
-<variantright> іздеу өрісі
-<question> admin.site.register(User Follower) жолы нені білдіреді?
-<variantright> UserFollower класын тіркеуді
-<question> Қандай жағдайда орналасу компонентін пайдалану қажет:
-<variantright> желінің өткізу қабілеті шектеулі болғанда
-<question> Жеке рұқсаты бар пайдаланушы үшін көріністі шектей алатын функция қалай аталады?
-<variantright> декоратор
-<question> if userFollower.followers.filter(username=request.user.username).exists кодын пайдаланушы толтырғыштары қандай функцияны орындайды?
-<variantright> оқырман есімінің сұрау салынған есімге сәйкестігін тексеру
-<question> tweets=Tweet.objects.filter(user=userProfile).order_by('-created_date') код қандай функцияны орындайды?
-<variantright> твиттерді пайдаланушы аты бойынша сүзу және күні бойынша реттеу
-<question> models.CharField жолы қандай өрісті орнатады?
-<variantright> таңбалы
-<question> urls.py файлындағы url(r'^user/(\w+)/$', Profile.as_view жолы нені білдіреді?
-<variantright> әкімші интерфейсіндегі пайдаланушы профиліне сілтемені
-<question> Label өрісі қай кезде қолданылады?
-<variantright> HTML пішінін құру кезіндегі белгі ретінде
-<question> "id" integer NOT NULL PRIMARY KEY жолы нені білдіреді:
-<variantright> нөлдік емес және бүтін сан түріндегі id өрісін
-<question> urls.py файлындағы url(r'^search/hashTag$',SearchHashTag.as_view())) жолы нені білдіреді?
-<variantright> хэштег іздеу бетіне сілтемені
-<question> Егер пайдаланушы, басқа Твит пайдаланушысының жауаптарын оқып жатқан жағдайда, қандай деректерді сақтауы тиіс?
-<variantright> оқи бастаған пайдаланушы туралы деректерді
-<question> 9 саны үшін humanize ішкі фреймворктің apnumber сүзгісі қандай нәтижені қайтарады? 
-<variantright> тоғыз
-<question> 130000000 саны үшін humanize ішкі фрейморкінің intcomma сүзгісі қандай нәтижені қайтарады?
-<variantright> 130,000,000
-<question> 1000000 саны үшін humanize ішкі фрейморкінің intcomma сүзгісі қандай нәтижені қайтарады?
-<variantright> 1,0 млн
-<question> Қайсы команда тікелей көшуді жүзеге асырады?
-<variantright> migrate
-<question> T = (4, 2, 3) түрінің кортежі бар. Операциялардың қайсысы t атауының кортежге (1, 2, 3) сілтеме жасауына әкеледі?
-<variantright> T = (1,) + T[1:]
-<question> кірістірілген enumerate () функциясы Python-да не үшін пайдаланады?
-<variantright> Элементтердің өздері және олардың индекстері бойынша бір уақытта қайталау үшін.
-<question> Жарнамалық мәтін жолынан барлық бірегей сөздерді жинау және шығару қажет. Аталған Python деректер түрлерінің қайсысы лайықты?
-<variantright> Жиын (set)
-<question> Келесі код қандай нәтиже береді?  def f(a, *pargs, **kargs): print(a, pargs, kargs) f(1, 2, 3, x=4, y=5)
-<variantright> 1 (2, 3) {'x': 4, 'y': 5}
-<question> X объектісінің әдістері мен атрибуттарын қалай тізімдеуге болады?
-<variantright> dir(x)
-<question> Келесі жазбаны қалай қысқаша ұсынуға болады? if X: A = Y else: A = Z
-<variantright> A = Y if X else Z
-<question> Егер n = 10**6 болса, тізімдегі нұсқаулардың қайсысы тез орындалады?
-<variantright> a = (i for i in range(n))
-<question> Келесі код экранға нені шығарады? a, *b, c = [1, 2] print(a, b, c)
-<variantright> 1 [] 2
-<question> Python көмегімен деректерді файлға жазу керек, бірақ егер файл әлі жоқ болса ғана. Open () нұсқаулығында қандай режимді көрсету керек?
-<variantright> 'x'
-<question> Python-ның пакет модульдерінің  __ init__.py файлындағы __all __ тізімі қандай қызмет атқарады?
-<variantright> Тізім from көмегімен импортталған кезде не экспорттау керектігін анықтайды*
-<question> Сынып операторының көмегімен сыныпты жариялау кезінде сынып атауынан кейін жақшаға не жазылады?
-<variantright> Егер сынып бір немесе бірнеше сыныптан мұра болса, суперкласс атаулары.
-<question> @Property декоры сынып әдісін сипаттауда қандай рөл атқарады?
-<variantright> Сіз атрибут ретінде даналық әдісіне жүгіне аласыз.
-<question> Python-да метакласс дегеніміз не және оны қалай қолдануға болады?
-<variantright> Данасы басқа класс болып табылатын сынып; оларды құру кезінде сыныптардың мінез-құлқын өзгерту үшін қолданылады.
-<question> Төмендегі әдістердің қайсысы Python-дағы дескрипторларға жатпайды?
-<variantright> __call__
-<question> Төмендегі тізімді көшіру әдістерінің қайсысы терең (deep copy) болып есептеледі?
-<variantright> new_list = copy.deepcopy(old_list)
-<question> functools.lru_cache не үшін қолданылады?
-<variantright> Функция нәтижелерін есте сақтау үшін, осылайша қайталанатын қоңырауларды жеделдету.
-<question> (with) өрнектері __enter__ әдісі контекст менеджерлерінің контекстінде не қызмет атқарады?
-<variantright> With өрнегінің ішінде код блогын орындау үшін қажетті ресурстарды инициализациялайды.
-<question> Пайдаланушы класы бар JSON жолында нысанды сериялау үшін қандай функцияны пайдалану керек?
-<variantright> json.dumps(obj, default=lambda o: o.__dict__)
-<question> Келесі мысалда Main Heading жолы қалай қолданылады:
-<variantright> көрнекі пішімдеу құралдарында не пішімделетінін көру үшін қолданылады
-<question> Normalize() Dom әдісі объектіні не істейді:
-<variantright> Барлық мәтіндік түйіндерді біріктіреді
-<question> >>> c = array([[1,2], [2,3], [4,5]]) массиві берілген. c[:,1] қимасы неге тең:
-<variantright> array([2, 3, 5])
-<question> Келесі кодты орындағаннан кейін ағымдағы модульде қандай жаңа атаулар пайда болады: import sre as re from re import compile
-<variantright> re және compile атаулары ғана
-<question> urlparse.urlsplit(«http://google.com/search?q=Python#1″): орындалу нәтижесі қандай болады:
-<variantright> (‘http’, ‘google.com’, ‘/search’, ‘q=Python’, ‘1’)
-<question> Курсор объектісінде next set() әдісі не үшін қолданылады:
-<variantright> сұрау нәтижесінің келесі жазбалар жинағына өту үшін
-<question> Бағдарламаны тексеруге көмектесетін мүмкіндіктерді қай модульден іздеу керек:
-<variantright> unittest
-<question> Poplib модулі POP3 серверімен жұмыс сеансы қалай ұсынылған:
-<variantright> РОРЗ класының экземпляры ретінде
-<question> Тізімдегі mod_python өңдегіштерінің қайсысы басқалардан бұрын орындалады:
-<variantright> PythonPostReadRequestHandler
-<question> Келесі өрнекті есептеу нәтижесінде не алынады: (0 < 5 <= 3) and (0 / 0):
-<variantright> False (немесе 0)
-<question> Төмендегі тұрақты өрнектердің қайсысы дұрыс:
-<variantright> (?P(ac))
-<question> Неліктен XML атаулар кеңістігі болып саналады:
-<variantright> бір құжатта XML-ді әртүрлі DTD-мен біріктіру үшін
-<question> Тұрақты өрнек дегеніміз не:
-<variantright> көптеген жолдарды сипаттайтын үлгі.
-<question> Gettext модулінің функциялары не үшін қажет:
-<variantright> бағдарламаны интернационалдандыруды қамтамасыз ету үшін
-<question> Ағындардың DB-API 2.0 үйлесімді модулінде, сол модульден алынған қосылымдарды да бір уақытта қолдана алатын жағдайға сәйкес келетін thread safety мәні қандай:
-<variantright> 2
-<question> XML өзінің тегтерін қолдана ма?
-<variantright> қолданады
-<question> Құлыптау мен ағындар арасындағы байланыс құралын қай сыныптың экземплярлары біріктіреді:
-<variantright> Condition
-<question> Python көмегімен функцияның Python тілінде жазылғаны белгілі болса, FUNC () функциясының ресми аргументтерінің аттарын қалай анықтауға болады:
-<variantright> inspect.getargspec(func)
-<question> Қандай әдіс берілген хабарламаның бірнеше бөлігі бар-жоғын білуге мүмкіндік береді:
-<variantright> get_main_type()
-<question> Қандай әдіс берілген хабарламаның бірнеше бөліктен тұратынын білуге мүмкіндік береді:
-<variantright> is_multipart()
-<question> Zope нені қамтиды:
-<variantright> DTML сценарийлерін қолдауды
-<question> Zope нені қамтиды:
-<variantright> өз веб-серверін
-<question> Юникодты u жолын koi8-r кодтауына қалай аударуға болады:
-<variantright> u.encode(‘koi8-r’)
-<question> FTP протоколы ашық жүйелердің өзара әрекеттесу моделінің қай деңгейіне жатады:
-<variantright> қосымшалар
-<question> Тізбекті есептеу үшін ең жақсы кірістірілген Python функциясы қандай (атап айтқанда, көпмүшенің мәнін Хорнер схемасы бойынша есептеуге):
-<variantright> reduce()
-<question> Python стандартты кітапханасының қай модулі WWW-мен төменгі деңгейде жұмыс істеуге мүмкіндік береді:
-<variantright> httplib
-<question> Объектімен барлық жұмыс тек Жалпыға қол жетімді интерфейс арқылы жүргізілетін объектінің ішкі құрылымы туралы ақпаратты жасыру деп аталады:
-<variantright> инкапсуляция
-<question> Нейрондық желілерді суреттердегі объектілерді тануға үйрету үшін қандай деректер жиынтығы қолданылады?
-<variantright> ImageNet
-<question> Бетті тану үшін қандай Python кітапханасын пайдалануға болады?
-<variantright> Dlib
-<question> Python-дағы қай кітапханада табиғи тілді өңдеу мәселелерін шешуге арналған көптеген модельдер бар? 
-<variantright> Hugging Face
-<question> Нейрондық желілерді беттерді тануға үйрету үшін қандай деректер жиынтығы қолданылады?
-<variantright> Labeled Faces in the Wild
-<question> Машиналық оқыту бағдарламалары мен нейрондық желілерді құру үшін қандай Тегін бұлттық платформаны қолдануға болады?
-<variantright> Google Colab
-<question> Path() орнына қандай әдіс қолданылады urls.py тұрақты өрнектерді маршрут ретінде беру үшін?
-<variantright> url()
-<question> Әр сайт үшін кэштеудің қандай пайдасы бар?
-<variantright> Бүкіл веб-сайтты кэштеу үшін қолданылады.
-<question> Django шаблондарында {{name}} нені білдіреді?
-<variantright> Атау Python айнымалы мәндерімен қалпына келтіріледі
-<question> Модельдің SQL сұрауын өңдеу үшін келесі командалардың қайсысы қолданылады?
-<variantright> sql миграция
-<question> Қолданыстағы (немесе ескірген) дерекқордың схемасын қарау үшін қандай Django командасы қолданылады?
-<variantright> manage.py inspect
-<question> Төменде келтірілген әдепкі құпия сөзді тексеру құралдарының қайсысына Django-да қолдау көрсетілмейді?
-<variantright> MaximumLengthValidator
-<question> Қолданыстағы жобада «Атаулар» деп аталатын жаңа қосымшаны іске қосу үшін Django командасы қандай?
-<variantright> manage.py startapp names
-<question> Төменде келтірілген Django-да жылдам қол жеткізу әдістерінің қайсысы html жауабын көрсетуді жеңілдетеді?
-<variantright> render_to_response
-<question> Төмендегі атрибуттардың қайсысы Django шаблон жүйесіндегі for циклі үшін жарамды?
-<variantright> forloop.counter0
-<question> жоба каталогтарында __init__.py-дың  мақсаты не?
-<variantright> Python қалтаны бума ретінде анықтауға мүмкіндік береді
-<question> Төмендегі командалардың қайсысы статикалық файлдарды басқару командасы емес?
-<variantright> python manage.py makemigrations
-<question> Төмендегі параметрлердің қайсысы main-URL s файл опциясын қамтиды?
-<variantright> root_url config
-<question> Django-ға негізделген құрылым?
-<variantright> MVT
-<question> django-да кэштеу үшін жарамды серверге жатпайды?
-<variantright> django.core.cache.backends.sys.memory
-<question> Django-ны орналастырудың қай нұсқасы көп жағдайда қарапайым, жылдам және тұрақты?
-<variantright> mod_wsgi
-<question> Django-да кэштеу стратегиялары қандай?
-<variantright> A және B
-<question> Python-да «Rainbow» деп аталатын сыныпты қалай дұрыс бастау керек?
-<variantright> class Rainbow:
-<question> Django-да HTTP сұрауын/жауабын орындаудың тәртібі қандай?
-<variantright> URL > view > template
-<question> Айнымалыны барлық үлгілерге қалай қол жетімді етуге болады?
-<variantright> RequestContext-ті қолдану.
-<question> Сыртқы кілтпен қосылған екі сыныпты өңдеуге мүмкіндік беретін бетті жасау үшін (мысалы, жеке кестелерде сақталатын сұрақ-жауап) қандай Django функциясын қолдануға болады?
-<variantright> Actions
-<question> Django-дағы қандай форма класының функциясы пішін өрістерін тегтер тізбегі ретінде көрсетеді?
-<variantright> as_p()
-<question> Django параметрлерін икемдеу үшін әдепкі параметрлер топтамасын ұсынады. Бұл параметрлерді Python-ның қай модулінен табуға болады?
-<variantright> django.conf.global_settings.py
-<question> PEP 8 нұсқауларына сәйкес қандай айнымалы атауы сәйкес келеді ?
-<variantright> number_of_fingers
-<question> Жобада 500 ауысу әрекеті жинақталған. Бұл жағдайда сіз қалай әрекет етер едіңіз?
-<variantright> олардың санын азайту үшін squashmigrations пайдаланамыз
-<question> Модельдермен жұмыс істеу кезінде F() объектісі қандай мүмкіндік береді? 
-<variantright> модель нысанын шығармай, дерекқор операцияларын орындайды
-<question> Бүтін сандарды сақтауға арналған Django өрісінің қандай түрі өріске жатпайды?
-<variantright> Negative Integer Field
-<question> Веб-серверді іске қосу немесе қосымшаны құру сияқты әр түрлі функцияларды орындайтын Django командасы?
-<variantright> manage.py
-<question> Django дизайнының бөлігі емес болып саналады?
-<variantright> Айқын емес айқыннын басым болады
-<question> WSGI деген не?
-<variantright> Интерфейс сипаттамалары
-<question> Django моделінің ағымдағы күйін файлға сақтау үшін қандай python модулін пайдалануға болады?
-<variantright> Pickle
-<question> Қандай пакет үшінші тарап емес және әдетте аутентификация үшін қолданылады?
-<variantright> django-rest-framework-jwt
-<question> Мекен-жайы көрінісі атауын құру арқылы қиын кодтаудан аулақ болуға көмектесетін django.urls пакетінде қандай функция бар?
-<variantright> reverse()
-<question> HTTP сұрауының ойдан шығарылған әдісі қандай?
-<variantright> PAUSE
-<question> django.shortcuts? ref- пакетінің бөлігі ретінде қандай көмекші функция қарастырылмаған?
-<variantright> render_to_request()
-<question> Үлгі айнымалы атауларында қандай таңбаларға жол берілмейді?
-<variantright> тыныс белгілері
-<question> Жабу үлгісі тегтерінің қайсысы жарамсыз?
-<variantright> % % end if empty %
-<question> Пішін экземплярын пайдалану кезінде пішін деректерінің өзгертілгенін тексеру үшін қандай әдісті қолдануға болады?
-<variantright> changed_data()
-<question> Django URL мекенжайын бағыттауды қалай басқарады?
-<variantright> тұрақты өрнектерді қолдану
-<question> Django аралық бағдарламалық жасақтамасының мақсаты қандай?
-<variantright> HTTP сұраулары мен жауаптарын глобалды өңдеу үшін
-<question> Берілгендердің қайсысы Django-дағы (ORM) объектілік реляциялық картаға  қатысты дұрыс?
-<variantright> Python-да кодты қолдана отырып, мәліметтер базасына сұраныстар жасауға мүмкіндік береді.
-<question> Django QuerySet класы дегеніміз не?
-<variantright> Django жасаған дерекқорға сұраныс Python-да берілген.
-<question> Django әкімші сайты не үшін қолданылады?
-<variantright> Модельдер үшін автоматты түрде жасалған әкімші интерфейсін қамтамасыз ету.
-<question> Django-да «миграция файлдарының» негізгі мақсаты қандай?
-<variantright> Уақыт өте келе дерекқор схемасындағы өзгерістерді анықтау және сақтау.
-<question> ORM – бұл?
-<variantright> Object-Relational Mapping
-<question> Django-да ORM не үшін қолданылады?
-<variantright> ORM мәліметтер базасымен өзара әрекеттесудің көп бөлігін орындайды
-<question> QuerySet дегеніміз не?
-<variantright> Бұл берілген модель нысандарының тізімі
-<question> all () әдісі не істейді?
-<variantright> Ағымдағы QuerySet көшірмесін қайтарады
-<question> Union() әдісі не істейді?
-<variantright> Екі немесе одан да көп QuerySet нәтижелерін біріктіру үшін SQL UNION операторын пайдаланады
-<question> difference () әдісі не істейді?
-<variantright> SQL EXCEPT операторын тек QuerySet-те бар элементтерді сақтау үшін пайдаланады, бірақ басқа QuerySet-те емес
-<question> using () әдісі не істейді?
-<variantright> Бұл әдіс бірнеше дерекқорды пайдаланғанда, қай QuerySet дерекқорын пайдаланатынын көрсетуге арналған
+<question> Адам мен компьютердің өзара әрекеттесуінің негізгі мақсаты?
+<variantright> Пайдаланушы белгілі бір тапсырманы орындай алатынын түсіну
+<question> Ғылым – бұл:
+<variantright> шындық туралы объективті білімді теориялық жүйелеу
+<question> Ғылымның қоғамдық құбылыс ретіндегі негізгі қызметтерінің бірі:
+<variantright> қоғамды басқару және бағыттау 
+<question> Зерттеу пәні – бұл:
+<variantright> объектінің жекелеген жақтары, оның қасиеттері мен ерекшеліктері
+<question> Зерттеу объектісі – бұл:
+<variantright> зерттеуші жұмыс істейтін шындықтың процесі немесе құбылысы 
+<question> Зерттеу жұмысының жалпы көлеміне кірмейді:
+<variantright> қосымша 
+<question> Зерттеудің жалпы нәтижелері туралы негізделген түсінік: 
+<variantright> зерттеудің мақсаты
+<question> Курстық жұмыс – бұл:
+<variantright> проблема бойынша қолда бар ақпаратты жүйелеуге және жалпылауға бағытталған ғылыми жоба
+<question> Зерттеу гипотезасы – бұл:
+<variantright> қандай да бір құбылыстарды түсіндіру үшін алға қойылған ғылыми болжам 
+<question> Жалпы үй–жайлардан жеке істер бойынша қорытындыларға көшу процесі болып табылады:
+<variantright> дедукция 
+<question> Жарияланбаған ақпарат көздеріне мыналар жатады:
+<variantright> рефераттар
+<question> Ғылыми зерттеу:
+<variantright> білімді қалыптастырумен аяқталатын объектілерді зерттеу 
+<question> Ғылым зерттейтін шындық саласы: 
+<variantright> зерттеу нысаны
+<question> Зерттеудің жалпы нәтижелері туралы негізделген түсінік: 
+<variantright> зерттеудің мақсаты 
+<question> Зерттеу жағдайын ұйымдастыруды көздейтін және оны бақылауға мүмкіндік беретін зерттеу әдісі:
+<variantright> тәжірибе
+<question> Зерттелуші тапсырмаларды орындайды, белгілі бір сынақтан өтеді деп болжанатын зерттеу әдісі: 
+<variantright> тестілеу
+<question> Мәтіннің баяндалу ретін көрсететін оқылғанның ең қысқаша жазбасы: 
+<variantright> тезис
+<question> Баспа басылымының мазмұны, мақсаты, формасы бойынша қысқаша сипаттамасы:
+<variantright> аңдатпа
+<question> Реферат келесі мақсаттар үшін қажет:
+<variantright> ақпаратты қысқартылған түрде беру
+<question> Кейбір мәтіннен нақты үзінді: 
+<variantright> дәйексөз
+<question> Ғылыми жұмысқа сыни пікір: 
+<variantright> рецензия
+<question> Мәлімдемелердің қайсысы академиялық жазуды жақсы сипаттайды?
+<variantright> Ол зерттеулер мен фактілерге негізделеді
+<question> Академиялық эсседе дипломдық жұмыстың мәлімдемесі қандай рөл атқарады?
+<variantright> Эссенің негізгі идеяларын жинақтайды
+<question> Академиялық жазуда неден аулақ болу керек?
+<variantright> Негізсіз жалпылау
+<question> Академиялық эссе құрылымының ажырамас бөлігі қандай компонент болып табылады?
+<variantright> Кіріспе, тезис, дәлелдеу, қорытынды
+<question> Академиялық жазудағы әдебиеттерге шолудың рөлі қандай?
+<variantright> Зерттеудің мәнмәтінін ұсыну
+<question> Ғылыми зерттеудің қай кезеңі гипотезаны тұжырымдаудан бұрын жүреді?
+<variantright> Міндеттерді қою
+<question> Ғылыми зерттеуде гипотезаны қалай тексеруге болады?
+<variantright> Эксперимент жүргізу
+<question> Ғылыми зерттеулердегі әдеби шолудың негізгі мақсаты не болып табылады?
+<variantright> Қолданыстағы білімді жүйелеу
+<question> Төмендегі тұжырымдардың қайсысы ғылыми зерттеулерде тұжырымдарды тұжырымдау үшін негіз болып табылады?
+<variantright> Алдын ала деректерді талдау
+<question> Ғылыми зерттеу нәтижелерін жариялау кезеңіне не кіреді?
+<variantright> Ғылыми мақала жазу
+<question> Мақала ғылыми контексте нені білдіреді?
+<variantright> Ғылыми-публицистикалық шығарма
+<question> Қандай жұмыс түрі әдетте ғылыми зерттеудің негізгі идеялары мен қорытындыларының қысқаша мазмұнын қамтиды?
+<variantright> Реферат
+<question> Ақпаратты аудитория алдында ауызша жеткізуге қандай құжат арналған?
+<variantright> Баяндама
+<question> Төмендегі жұмыс түрлерінің қайсысы әдетте кіріспені, негізгі бөлімді және қорытындыны қоса алғанда, ресми құрылымды қажет етеді?
+<variantright> Реферат
+<question> Қандай құжат ғылыми шолу немесе зерттеудің негізгі идеяларының құрылымдық мәлімдемесі болып табылады?
+<variantright> Мақала
+<question> Ғылыми-зерттеу қызметі нені білдіреді?
+<variantright> Жаңа білімді жүйелі түрде іздеу және құру
+<question> Ғылыми зерттеудің қандай кезеңі зерттеудің мақсаты мен міндеттерін анықтауды қамтиды?
+<variantright> Міндеттерді қою
+<question> Зерттеушінің эксперименттегі кездейсоқ факторлардың әсерін барынша азайтуға деген ұмтылысын қандай ұғым сипаттайды?
+<variantright> Бақылау
+<question> Ғылыми зерттеудегі гипотеза нені білдіреді?
+<variantright> Тексерілуі мүмкін болжам
+<question> Қандай кезең жиналған деректерді бағалауды және гипотезаны тексеруді қамтиды?
+<variantright> Нәтижелерді талдау
+<question> Қандай термин ғылыми зерттеу құрылатын негізгі идеяларды немесе тұжырымдамаларды білдіреді?
+<variantright> Теориялық негіз
+<question> Зерттеуші өз зерттеулерінің қадамдары мен процестерін ашық сипаттауы керек деген ұғыммен қандай ұғым байланысты?
+<variantright> Әдістеме
+<question> Әдеби шолудың қандай түрі белгілі бір тақырып бойынша бар білімді қамтиды?
+<variantright> Интегративті
+<question> Зерттеу нәтижелерін жұртшылыққа жеткізу процесі үшін қандай термин қолданылады?
+<variantright> Тарату
+<question> Зерттеуші деректердегі ықтимал бұрмалауларды қалай азайта алады?
+<variantright> Топты басқару
+<question> Қандай термин зерттеу тақырыбының жалпылама тұжырымын сипаттайды?
+<variantright> Мәселе
+<question> Зерттеу тобының мүшелерін олардың тәжірибесі мен біліктілігіне қарай таңдау процесі қалай аталады?
+<variantright> Персоналды іріктеу
+<question> Зерттеу жұмысының сапасын бағалаудың жүйелі тәсіліне қандай ұғым жатады?
+<variantright> Рецензиялау
+<question> Зерттеуде қолданылатын процедуралар, қадамдар мен құралдар жиынтығына қатысты қандай термин қолданылады?
+<variantright> Әдістеме
+<question> Зерттеу мақсатына жету үшін атқарылатын іс-әрекеттердің реттілігі қалай аталады?
+<variantright> Рәсім
+<question> Ғылым – бұл...
+<variantright> объективті білімді қалыптастыру және теориялық жүйелеу
+<question> Ғылыми зерттеу – бұл... 
+<variantright> мақсатқа бағытталған таным
+<question> Ғылымның әдіснамасы – бұл...
+<variantright> нақты ғылымда жұмыс істейтін әдістер жүйесі 
+<question> Теория – бұл...
+<variantright> білімнің белгілі бір саласындағы тәжірибені логикалық жалпылау
+<question> Ғылыми зерттеу әдіснамасының негізін мыналар құрайды: 
+<variantright> диагностикалық әдіс
+<question> Семиотика – бұл...
+<variantright> нақты пәнді оқыту кезінде ақпараттың болуы
+<question> Инновацияны коммерцияландыру нені білдіреді?
+<variantright> идеяны немесе технологияны коммерциялық табысты өнімге аудару процесі  
+<question> Жоспар-проспект –
+<variantright> жұмыс мазмұнының негізгі ережелері, құрылымы, бөліктерінің көлемі туралы құжат
+<question> Аңдатпа –
+<variantright> басылымның мазмұнына, мақсатына, нысанына қысқаша сипаттама
+<question> Ғылыми жұмыстың мазмұны:
+<variantright> ғылыми және әдістемелік жұмыстардың анықтамалық аппаратының міндетті элементтері 
+<question> Түйіндеме –
+<variantright> жұмыстың, мақаланың, баяндаманың мазмұнын қысқаша түрде баяндау 
+<question> Ғылыми жұмыстың қосымшалары: 
+<variantright> басылымның соңында орналастырылады 
+<question> Ғылыми жұмыстың жалпы көлеміне кірмейді:
+<variantright> қосымша
+<question> Абзац білдіреді:
+<variantright> мәтіннің әрбір бөлігінің бірінші жолының басындағы оңға шегініс
+<question> Ғылыми мәтінге мыналар тән 
+<variantright> мағыналық толықтығы, тұтастығы және байланыстылығы
+<question> Зерттеудің жалпы нәтижелерінің негізделген тұжырымдамасы:
+<variantright> зерттеу міндеті
+<question> Ғылыми мәтіннің авторы үшін маңызды қасиет –
+<variantright> айқындық, түсінікті және түсінікті жаза білу
+<question> Келтірілген мәтін дәл сәйкес келуі керек 
+<variantright> библиографиялық стандарттардың талаптарын сақтай отырып дереккөздің мазмұнына 
+<question> Ғылыми-зерттеу мақсаттары:
+<variantright> теориялық және эксперименттік зерттеу жұмыстарының барлық дәйекті кезеңдері
+<question> Зерттеудің мақсаты:
+<variantright> эксперимент не үшін жүргізіледі деген сұраққа жауап
+<question> Табиғат, қоғам және ойлау туралы жаңа білім алуға бағытталған зерттеу ортасы:
+<variantright> Ғылым
+<question> XVI-XVII ғасырлардан бастап ғылымды бөліп көрсету бағыты.:
+<variantright> зерттеу бағытында
+<question> Белгілі бір принциптерге негізделген өзара байланыстың анықтығы және осы байланыстың логикалық қорытындысы:
+<variantright> ғылымның классификациясы
+<question> Ғылыми зерттеулерді жіктеуге қатысты қате мәлімдемені таңдаңыз:
+<variantright> зерттелетіндердің санына байланысты
+<question> Қоғамдық өндіріске қатысты ғылыми жұмыстарға не жатады?
+<variantright> жаңа технологиялық үрдістер
+<question> Мемлекеттік бюджеттен қаржыландыру дегеніміз:
+<variantright> ғылыми зерттеулерді мемлекеттік бюджет есебінен қаржыландыру
+<question> Ғылыми кадрлар жүйесіне кірмейді:
+<variantright> Бакалавр дәрежесі
+<question> Латын тілінен аударғанда бұл сөз "тәрбиеші", "мұғалім", "көшбасшы" дегенді білдіреді.
+<variantright> Магистр
+<question> Академиялық дайындық дәрежесі нені көрсетеді?
+<variantright> түлектің білімін көрсету
+<question> Магистрлік жұмысты жүргізу:
+<variantright> мемлекеттік аттестаттау комиссиясына құжаттарды тапсыру
+<question> Докторантурада оқу кезеңі:
+<variantright> 3 жыл
+<question> Бакалаврлар оқу үдерісінде белгіленген жоспарға сәйкес тапсыратын бақылау түрі:
+<variantright> Аралық бақылау
+<question> Докторантураға түсу үшін қажетті талаптар:
+<variantright> ғылыми-педагогикалық 2 жылдық тәжірибе
+<question> Докторлық диссертацияны қорғауда анықталған қарсыластар:
+<variantright> үш ғылым докторы
+<question> Ғылым кандидаты дипломын беру туралы түпкілікті шешім қабылдайтын ұйым:
+<variantright> ВАК
+<question> Ғылымның соңғы жетістіктерінің нәтижелері бойынша мамандардың білімін жүйелі түрде толықтыру және техникалар:
+<variantright> біліктілікті арттыру
+<question> Қазақстан Республикасының Жоғары ғылыми мекемесі – қоғамдық және жаратылыстану ғылымдары салалары бойынша еліміздің барлық жоғары оқу орындары мен ғылыми мекемелерінде ғылыми жұмыстарды жүзеге асыратын ұйым:
+<variantright> ҚР ҰҒА
+<question> Академияның басшылығымен төрт жылда бір рет Қазақстан Республикасының Үкіметінде тағайындалатын тұлға:
+<variantright> Ғылым академиясының президенті
+<question> Елдегі ғылыми зерттеулердің басым бөлігі жүзеге асырылатын орын:
+<variantright> ЖОО
+<question> Проблемалық зертханалар мен ғылыми-зерттеу институттары үшін тһебөлінген персонал:
+<variantright> ғылыми-техникалық қызметкерлер
+<question> ЖОО-да жүргізілген зерттеулердің тиімділігі:
+<variantright> ғалымдардың ғылыми жұмыстарға қатысуы
+<question> Мамандардың білімін заман талабына сай дайындайтын оқытушыларды даярлау бағыты:
+<variantright> оқытушылардың біліктілігін арттыру
+<question> Студенттердің ғылыми-зерттеу жұмыстарының заманауи мәні қандай элементтен тұрады?
+<variantright> студенттердің ғылыми-зерттеу жұмыстары
+<question> Бастауыш курс студенттерінің ғылыми-зерттеу жұмыстарының қорытындысы:
+<variantright> Реферат
+<question> Университетте студенттердің ғылыми-зерттеу жұмыстарын жүзеге асыру:
+<variantright> оқу процесінде және сабақтан тыс уақытта
+<question> Студенттердің ғылыми-зерттеу жұмыстары оқыту нысанына жатпайды:
+<variantright> студенттің жеке тапсырмалары
+<question> Курстық жұмыс - бұл:
+<variantright> студенттің болашақ мамандығына сәйкес ғылыми-зерттеу жұмысы
+<question> СҒЗЖ оқудан тыс түрге жатпайды:
+<variantright> қалааралық жарыстарға қатысу
+<question> Зерттеушілер өз жұмыстарын ұсынатын және талқылайтын ғылыми жұмысты ұйымдастыру формасы:
+<variantright> Конференция
+<question> Конференция, онда теориялық тұрғыдан зерттеулер мен эксперименттер барысында туындайтын әртүрлі ғылыми мәселелер мен мәселелерді шешу тәсілдері талқыланады:
+<variantright> ғылыми-теориялық
+<question> Конференцияларға қатысу формасы:
+<variantright> тікелей, қашықтан немесе тыңдаушы ретінде
+<question> Ғылыми танымның әдіснамалық негізі
+<variantright> Болжау
+<question> Адам ойының надандықтан білімге ауысу тенденциясы:
+<variantright> Таным
+<question> Заттардың қасиеті немесе шынайы әлем құбылыстарының сезім мүшелеріне әсері:
+<variantright> Көрнекілендіру
+<question> Адамның миында белгілі бір уақытта сезім мүшелеріне әсер ететін заттардың немесе жалпы құбылыстардың бейнесі:
+<variantright> Түйсік
+<question> Заттың немесе құбылыстың қосымша бейнесі:
+<variantright> Түсіну
+<question> Адам миындағы зат пен құбылыс арасындағы заңды байланыстар мен себеп-салдарлық байланыстардың орталықтандырылған және кеңейтілген бейнесі:
+<variantright> Ойлау
+<question> Ақиқатты кешенді түсіндіру, жалпылама білім жүйесі:
+<variantright> Теория
+<question> Ғылыми-техникалық тапқырлық пен жаңалықтарды көрсететін ұғым:
+<variantright> Инновациялар
+<question> Зерттеудің ғылыми әдісі:
+<variantright> тәжірибе
+<question> Эталлонмен салыстыру арқылы бірнеше көлемнің сандық мәнін анықтайтын физикалық процесс:
+<variantright> өлшем
+<question> Фактілер бойынша рефлексия (жалпы қорытынды жасау):
+<variantright> Индукция
+<question> Инновациялық өнімді коммерцияландыруда төмендегі кезеңдердің қайсысы бірінші болып табылады?
+<variantright> нарықты және қажеттіліктерді зерттеу  
+<question> Зерттеу тақырыбының өзектілігі
+<variantright> бұл жағдайда белгілі бір мәселені шешу үшін тақырыптың маңыздылық дәрежесі
+<question> Зерттеудің мақсаты:
+<variantright> эксперимент не үшін жүргізіледі деген сұраққа жауап
+<question> Ғылыми жұмыста құбылысты белгілі бір жағынан зерттеу:
+<variantright> зерттеу нысаны
+<question> Ғылыми зерттеу құрылымына кірмейді:
+<variantright> аңдатпа
+<question> Ғылыми мәтіннің ерекшеліктері:
+<variantright> ғылыми-техникалық терминологияны қолдануда
+<question> Ғылыми мәтін келесі түрде ұсынылуы керек:
+<variantright> бөлімдер, бөлімшелер, тараулар түрінде
+<question> Қорытынды мынаны білдіреді:
+<variantright> дәлелді нәтижелерді қамтиды
+<question> Ғылыми жұмыстың мазмұны келесідей болуы керек:
+<variantright> жұмыстағы барлық тақырыптардың атаулары, бастапқы беттерімен
+<question> Ғылыми жұмыстың кіріспесінде мыналарды көрсету қажет:
+<variantright> зерттеу тақырыбының өзектілігі
+<question> Жұмыстың мазмұнында көрсетіледі:
+<variantright> бастапқы беттермен жұмыстағы барлық тақырыптардың атаулары
+<question> Зерттеудің мақсатын тұжырымдау келесі сұраққа жауап береді:
+<variantright> не зерттелуде?
+<question> Ғылыми зерттеулер, қоғамдық ғылыми баяндамалар мен баяндамалар саласына қатысты ішкі стиль:
+<variantright> академиялық
+<question> Академиялық шешендік қолданылмайды:
+<variantright> митингіде сөз сөйлеу
+<question> Аталған жанрлар арасындағы ғылыми стильдегі ауызша қарым-қатынас түрі:
+<variantright> пікірсайыс
+<question> Негізінен дәйексөздерден тұратын конспект:
+<variantright> мәтіндік
+<question> Кәсіби қарым-қатынас саласында жұмыс істейтін ғылым мен техниканың әр түрлі салаларындағы арнайы сөздердің жиынтығы:
+<variantright> терминология
+<question> Аталған жанрлар арасында ғылыми стильдегі жазбаша қарым-қатынас түрі:
+<variantright> монография
+<question> Кез келген мәтін туралы толық ақпарат:
+<variantright> реферат
+<question> Диспозиция - бұл:
+<variantright> сөйлеу материалының орналасуы
+<question> Жинақтың негізгі мәтінінің құрамдас бөлігі, ол кез келген тақырыпты, идеяны, сұрақты қамтитын толық жұмыс, мерзімді, үздіксіз басылымға немесе шұғыл емес жинаққа арналған:
+<variantright> мақала
+<question> Олар мақаланың негізгі мағыналық мазмұнын білдіреді, оқырманға бағдар ретінде қызмет етеді және мақалаларды электронды базалардан іздеу үшін қолданылады:
+<variantright> түйінді сөздер
+<question> Мәтіннің кез келген шығармадан өзгеріссіз алынған және басқа мәтінде пайдаланылған бөлігі көбінесе оның қайдан алынғанын көрсетеді:
+<variantright> дәйексөз
+<question> Мақаланың негізгі мәтініне, кестелеріне немесе графикалық материалдарына қысқаша толықтырулар, түсініктемелер мен түсініктемелер:
+<variantright> аңдатпа
+<question> Қысқа мәтін болып табылатын және мақаланың негізгі идеясын, оның құрылымдық бөлігін білдіретін баспа элементі:
+<variantright> эпиграф
+<question> Бастапқы дереккөздегі негізгі ақпаратты, жаңа мәліметтерді, маңызды деректерді көрсететін құжат:
+<variantright> реферат
+<question> Мақаланың мақсаты, мазмұны, түрі, нысаны және басқа да ерекшеліктері бойынша қысқаша сипаттамасы:
+<variantright> аңдатпа
+<question> Студенттің өз бетінше, жазбаша, ғылыми зерттеуі, таңдалған тақырып бойынша қызықты сұрақтарды талдау және оларға жауап алу:
+<variantright> реферат
+<question> Ғылыми мәселені тұжырымдау, оның өзектілігін анықтау, шешуді қажет ететін маңызды міндеттермен байланыстыру бөлімі, ғылымның немесе практикалық қызметтің белгілі бір саласын дамыту үшін маңыздылығы:
+<variantright> кіріспе
+<question> Сыни талдау негізінде автор алған нәтижелерді тұжырымдау:
+<variantright> қорытынды
+<question> Ғылыми жұмысқа сыни шолу:
+<variantright> рецензия
+<question> Ақпаратты беруге немесе сақтауға арналған:
+<variantright> құжат
+<question> Ғылыми ізденістермен, зерттеулермен, эксперименттермен байланысты ғылыми сипаттағы жұмыс:
+<variantright> ғылыми-зерттеу жұмысы
+<question> Ғылыми-зерттеу қызметінің принциптері, әдістері мен тәсілдері:
+<variantright> ғылым әдіснамасы
+<question> Тәжірибеге негізделген зерттеу әдістері:
+<variantright> эмпирикалық
+<question> Ғылымның анықтамасы:
+<variantright> шындық туралы объективті білімді теориялық жүйелеу
+<question> Ғылымның әлеуметтік құбылыс ретіндегі негізгі қызметтерінің бірі:
+<variantright> қоғамды басқару және басқару
+<question> Ғылыми жұмыстағы зерттеу пәні:
+<variantright> объектінің жеке жақтары, қасиеттері, ерекшеліктері
+<question> Ғылыми жұмыстағы зерттеу объектісі:
+<variantright> зерттеуші жұмыс істеп жатқан шындық процесі немесе құбылысы
+<question> Ғылыми жұмыстағы тізімдер, құжаттар, сызбалар мен сызбалар:
+<variantright> қосымша
+<question> Зерттеу нәтижелерін негізделген түсіну:
+<variantright> зерттеудің мақсаты
+<question> Студенттің курстық жұмысы:
+<variantright> мәселе бойынша қолда бар деректерді жүйелеуге және жалпылауға бағытталған ғылыми жоба
+<question> Ғылыми жұмыстағы зерттеу гипотезасы:
+<variantright> кез келген құбылыстарды түсіндіру үшін ұсынылған ғылыми болжам
+<question> Алғышарттардан жекелеген жағдайлар туралы тұжырымдарға көшу процесі:
+<variantright> дедукция
+<question> Жарияланбаған ақпараттың түрі:
+<variantright> реферат
+<question> Ғылыми зерттеулер - бұл:
+<variantright> білімнің артуына әкелетін объектілерді зерттеу процесі
+<question> Зерттелетін сенімділік саласы:
+<variantright> зерттеу нысаны
+<question> Зерттеу нәтижелерінің қорытындылары:
+<variantright> зерттеудің мақсаты
+<question> Ғылыми жұмыстағы зерттеу жағдайын ұйымдастыруды қарастыратын және оны бақылауға мүмкіндік беретін зерттеу әдісі:
+<variantright> тәжірибе
+<question> Зерттеу әдісіне белгілі бір сынақ жүргізу:
+<variantright> тестілеу
+<question> Ғылыми жұмыс мәтіні мазмұнының жүйелілігін көрсететін ең қысқа жазба:
+<variantright> тезис
+<question> Ғылыми жұмыстың қысқаша сипаттамасы:
+<variantright> аңдатпа
+<question> Ақпаратты қысқартылған түрде беру:
+<variantright> конспект жазу
+<question> Ғылыми жұмыстағы мәтіннің нақты үзіндісі:
+<variantright> дәйексөз
+<question> Ғылыми мәтінді жазбаша талдау:
+<variantright> рецензия
+<question> Академиялық жазуды сипаттайтын тұжырымдама:
+<variantright> ол зерттеулер мен фактілерге негізделген
+<question> Академиялық эсседегі тезистің рөлі:
+<variantright> эссенің негізгі идеяларын біріктіреді
+<question> Академиялық хатты жазу барысында рұқсат етілмейді:
+<variantright> негізсіз жалпылау
+<question> Эссе құрылымының ажырамас бөлігі болып табылатын компонент:
+<variantright> кіріспе, тезис, дәлелдеу, қорытынды
+<question> Зерттеудің контекстін көрсету мынаны білдіреді:
+<variantright> Академиялық жазудағы әдебиеттерге шолу
+<question> Гипотеза тұжырымдалғанға дейін жүргізілген ғылыми зерттеу кезеңі:
+<variantright> мәселені қою
+<question> Ғылыми зерттеулердегі гипотезаларды тексеру әдісі:
+<variantright> эксперимент жүргізу
+<question> Ғылыми зерттеулердегі әдебиеттерді шолудың негізгі мақсаты:
+<variantright> қолданыстағы білімді жүйелеу
+<question> Қорытынды жасауға негіз болатын ғылыми зерттеулердегі қорытындылар:
+<variantright> деректерді талдау
+<question> Ғылыми мақала жазу мынаны білдіреді:
+<variantright> зерттеу нәтижелерін жариялау
+<question> Ғылыми-публицистикалық шығарма:
+<variantright> ғылыми контекстегі мақала
+<question> Студенттің ғылыми зерттеулердегі негізгі идеялары мен тұжырымдарының қысқаша мазмұнын қамтитын жұмыс:
+<variantright> Реферат
+<question> Ақпаратты ауызша ұсынуға арналған құжат:
+<variantright> Есеп
+<question> формальды құрылымды қамтитын жұмыс түрі:
+<variantright> Реферат
+<question> зерттеудің негізгі идеяларының құрылымдық мазмұны болып табылатын құжат:
+<variantright> Мақала
+<question> Жаңа білімді жүйелі түрде іздеу:
+<variantright> ғылыми-зерттеу қызметі
+<question> Мақсаттар мен міндеттерді анықтауды қамтитын ғылыми зерттеу кезеңі:
+<variantright> мәселені қою
+<question> Эксперименттегі кездейсоқ факторлардың әсерін азайтуға деген ұмтылысты сипаттайтын ұғым:
+<variantright> Бақылау
+<question> Болжам-бұл:
+<variantright> тексеруге болатын болжам
+<question> Деректерді бағалауды және гипотезаны тексеруді қамтитын кезең:
+<variantright> нәтижелерді талдау
+<question> Негізгі идеяларды немесе тұжырымдамаларды білдіретін ғылыми зерттеулерге негізделген термин:
+<variantright> теориялық негіз
+<question> зерттеудің қадамдары мен процестері ашық түрде сипатталуы керек деген тұжырымдама:
+<variantright> әдістеме
+<question> Белгілі бір тақырып бойынша бұрыннан бар білімді қамтитын әдеби шолу түрі:
+<variantright> Интегративті
+<question> Идеяларды, іске асыру әдістерін жеткізуге бағытталған үдеріс:
+<variantright> Тарату
+<question> Деректердегі ықтимал бұрмалауларды азайту әдісі:
+<variantright> топтық бақылау
+<question> Тақырыптың жалпыланған түсінігін сипаттайтын термин:
+<variantright> Мәселе
+<question> Зерттеу тобының мүшелерін ғылыми-зерттеу жұмысына олардың тәжірибесі мен біліктілігіне қарай іріктеу процесі:
+<variantright> қызметкерлерді іріктеу
+<question> Ғылыми-зерттеу жұмысының сапасын бағалаудың жүйелі тәсіліне жататын ұғым:
+<variantright> рецензиялау
+<question> Ғылыми зерттеулерде қолданылатын процедуралар, қадамдар мен құралдар жиынтығына қатысты термин:
+<variantright> Әдістеме
+<question> Ғылыми зерттеудің мақсатына жету үшін іс-әрекеттердің реттілігі:
+<variantright> Рәсім
+<question> "Ғылым" терминіне анықтама беріңіз:
+<variantright> объективті білімді дамыту және теориялық жүйелеу
+<question> Ғылыми зерттеу дегеніміз:
+<variantright> белгілі бір мақсатпен таным
+<question> Ғылыми жұмыстың әдістемесі:
+<variantright> нақты ғылымда жұмыс істейтін әдістер жүйесі
+<question> Ғылыми жұмыстың теориясы дегеніміз не:
+<variantright> белгілі бір білім саласындағы тәжірибені логикалық жалпылау
+<question> зерттеу әдіснамасының негіздері:
+<variantright> диагностика әдісі
+<question> оқытудағы семиотика - бұл:
+<variantright> белгілі бір пәнді оқытуда қолданылатын ақпараттың болуы
+<question> Студенттің курстық жұмысы - бұл:
+<variantright> мазмұны берілген тақырыпқа қатысты ақпаратты ұсынатын құжат
+<question> Зерттеу жұмысындағы жоспар-проспект мынаны білдіреді:
+<variantright> жұмыс мазмұнының негізгі ережелері, құрылымы, бөліктерінің көлемі туралы құжат
+<question> Ғылыми жұмыстағы аңдатпа мынаны білдіреді:
+<variantright> мақаланың мазмұнына, мақсатына, нысанына қысқаша сипаттама
+<question> Ғылыми-зерттеу жұмысының мазмұны:
+<variantright> ғылыми жұмыстың анықтамалық аппаратының міндетті элементтері
+<question> Түйіндеме (франц. резумер-қысқаша мазмұндама):
+<variantright> жұмыстың, мақаланың, баяндаманың мазмұнын қысқаша түрде жеткізу
+<question> Басылымдағы қосымшаның орналасқан жері:
+<variantright> басылымның соңында орналастырылады
+<question> Ғылыми-зерттеу жұмысының жалпы көлеміне кірмейді:
+<variantright> қосымша
+<question> Академиялық хаттағы абзац мынаны білдіреді:
+<variantright> мәтіннің әрбір бөлігінің бірінші жолының басындағы оңға шегініс
+<question> Ғылыми мәтіннің қасиеті:
+<variantright> семантикалық толықтық
+<question> Ғылыми зерттеудің жалпы нәтижелерін негізделген түсіну:
+<variantright> зерттеу тапсырмасы
+<question> Мәтін авторы үшін маңызды қасиет:
+<variantright> айқындық, жаза білу қолжетімді және түсінікті
+<question> Түсіндірме жазбада келтірілген (дәйексөз келтірілген) мәтін дәл сәйкес келуі керек:
+<variantright> міндетті түрде сілтеме жасау керек дереккөз
+<question> Ғылыми-зерттеу міндеттері:
+<variantright> теориялық және эксперименттік зерттеу жұмыстарының барлық дәйекті кезеңдері
+<question> Ғылыми-зерттеу мақсаты:
+<variantright> эксперимент не үшін жүргізіледі деген сұраққа жауап
+<question> Қоғам, ойлау және табиғат туралы жаңа білім алуға бағытталған зерттеу ортасы:
+<variantright> Ғылым
+<question> XVI-XVII ғасырлардағы ғылым түрлерінің классификациясы:
+<variantright> зерттеу бағытында
+<question> Принциптерге негізделген өзара байланыстың анықтығы және осы байланыстың логикалық қорытындысы:
+<variantright> ғылымның классификациясы
+<question> Зерттеулердің жіктелуіне қатысты қате түсінік:
+<variantright> зерттелетіндердің санына байланысты
+<question> Қоғамдық өндіріспен байланысты ғылыми жұмыстар:
+<variantright> жаңа технологиялық процестер
+<question> Ғылыми зерттеулерді мемлекеттік бюджет есебінен қаржыландыру
+<variantright> мемлекеттік бюджеттен қаржыландыру
+<question> Ғылыми кадрларға жатпайды:
+<variantright> Бакалавр дәрежесі
+<question> Қазақстандағы ең төменгі ғылыми дәреже:
+<variantright> ғылым кандидаты
+<question> Оқу орны түлегінің білімін көрсету:
+<variantright> академиялық дайындық дәрежесі
+<question> Бітірушінің қорытынды жұмысы:
+<variantright> мемлекеттік аттестаттау комиссиясына құжаттарды тапсыру
+<question> Ғылыми-педагогикалық бағыт бойынша магистратурада оқу мерзімі:
+<variantright> 2 жыл
+<question> Белгіленген жоспарға сәйкес бакалаврлар ұсынатын бақылау түрі:
+<variantright> Аралық бақылау
+<question> Магистратураға түсу үшін қажетті талаптар:
+<variantright> бакалавр дәрежесі бойынша дипломның болуы
+<question> Коммерцияландыру кезінде патенттеудің мақсаты қандай?
+<variantright> зияткерлік меншікті қорғау және көшірудің алдын алу  
+<question> phD докторы дипломын беру туралы түпкілікті шешім қабылдайтын ұйым:
+<variantright> ВАК
+<question> Төмендегілердің қайсысы коммерцияландыруға арналған бизнес-модельдің негізгі элементі болып табылады?
+<variantright> Тарату арналары және тұтынушылар үшін құндылық стратегиялары  
+<question> Қоғамдық және жаратылыстану ғылымдары салалары бойынша еліміздің барлық жоғары оқу орындары мен ғылыми мекемелерінде ғылыми жұмыстарды жүзеге асыратын ұйым:
+<variantright> ҚР ҰҒА
+<question> Төрт жылда бір рет Академия басшысы тағайындайтын адам:
+<variantright> Ғылым академиясының президенті
+<question> Ғылыми зерттеулердің басым бөлігі жүзеге асырылатын орын:
+<variantright> ЖОО
+<question> Ғылыми-зерттеу институттары үшін бөлінген персонал:
+<variantright> ғылыми-техникалық қызметкерлер
+<question> Ғалымдардың ғылыми жұмыстарға қатысу нәтижелері:
+<variantright> жүргізілген зерттеулердің тиімділігі
+<question> Оқытушылардың білімін дайындайтын оқытушыларды даярлау бағыты:
+<variantright> оқытушылардың біліктілігін арттыру
+<question> ЖОО студенттерінің ғылыми-зерттеу жұмыстарының заманауи маңызы:
+<variantright> студенттердің ғылыми-зерттеу жұмыстары
+<question> Студенттердің жазбаша ғылыми-зерттеу жұмыстарының түрі:
+<variantright> Реферат
+<question> Студенттердің ғылыми-зерттеу жұмыстарын жүзеге асыру:
+<variantright> оқу процесінде және сабақтан тыс уақытта
+<question> Ғылыми-зерттеу жұмыстары оқыту нысанына жатпайды:
+<variantright> студенттің жеке үй шаруасы
+<question> Коммерцияландыру контекстінде франчайзинг дегеніміз не?
+<variantright> компания брендті пайдалану құқығын және шаруашылық операцияларын басқа кәсіпкерлерге беретін бизнес үлгісі
+<question> Студенттердің ғылыми үйірмелері:
+<variantright> пән бойынша ғылыми-зерттеу жұмысы
+<question> Өз жұмыстарын ұсынатын және талқылайтын ғылыми жұмысты ұйымдастыру формасы:
+<variantright> Конференция
+<question> Конференция, онда әртүрлі ғылыми мәселелер мен мәселелерді шешудің теориялық тәсілдері талқыланады:
+<variantright> ғылыми-теориялық
+<question> Адам миындағы зат пен құбылыс арасындағы заңды байланыс пен себеп-салдарлық байланыстардың орталықтандырылған және кеңейтілген бейнесі:
+<variantright> Ойлау
+<question> Жалпыланған білім жүйесі, кешенді түсініктеме:
+<variantright> Теория
+<question> Жаңалық пен ғылыми-техникалық тапқырлықты көрсететін ұғым:
+<variantright> Инновациялар
+<question> Ғылыми-зерттеу әдісі:
+<variantright> тәжірибе
+<question> Физикалық процесс:
+<variantright> өлшем
+<question> Фактілерден жалпы қорытындылар:
+<variantright> Индукция
+<question> Ғылымның әлеуметтік құбылыс ретіндегі негізгі қызметтерінің бірі:
+<variantright> техникалық прогресті ілгерілету
+<question> Ғылыми зерттеу тақырыбының өзектілігі
+<variantright> бұл жағдайда белгілі бір мәселені шешу үшін тақырыптың маңыздылық дәрежесі
+<question> Ғылыми зерттеудің мақсаты:
+<variantright> эксперимент не үшін жүргізіледі деген сұраққа жауап
+<question> Мақалада құбылысты белгілі бір жағынан зерттеу:
+<variantright> зерттеу нысаны
+<question> Зерттеу құрылымына кірмейді:
+<variantright> аңдатпа
+<question> Ғылыми мәтінді ұсыну:
+<variantright> бөлімдер, бөлімшелер, тараулар түрінде
+<question> Ғылыми жұмыстың қорытындысы:
+<variantright> дәлелді нәтижелерді қамтиды
+<question> Мазмұнға не кіреді?
+<variantright> жұмыстағы барлық тақырыптардың атаулары, бастапқы беттерімен
+<question> Кіріспеде нені көрсету қажет?
+<variantright> зерттеу тақырыбының өзектілігі
+<question> Мазмұнында не көрсетіледі?
+<variantright> жұмыстағы барлық тақырыптардың атаулары, бастапқы беттерімен
+<question> Зерттеу мақсатын тұжырымдау сұрақтары:
+<variantright> не зерттелуде?
+<question> Қоғамдық ғылыми баяндамалар саласына байланысты ішкі стиль:
+<variantright> академиялық
+<question> ғылыми стильдегі қарым-қатынастың ауызша түрі:
+<variantright> пікірсайыс
+<question> Конспект -дан дәйексөздер:
+<variantright> мәтіндік
+<question> Ғылыми тілдің дамуы сипатталады:
+<variantright> компрессиямен және ақпараттылықты арттырумен
+<question> Ғылым мен техниканың әртүрлі салаларындағы арнайы сөздердің жиынтығы:
+<variantright> терминология
+<question> Қарым-қатынастың ғылыми стильдегі жазбаша түрі:
+<variantright> монография
+<question> Бір тақырып бойынша толық ақпарат:
+<variantright> реферат
+<question> Ойлау тәсілі жеке фактілерден, ережелерден жалпы қорытындыға дейін:
+<variantright> индукция ұғымының анықтамасы
+<question> Оқырман үшін бағдар қызметін атқарады және мақалаларды электронды базалардан іздеу үшін қолданылады:
+<variantright> түйінді сөздер
+<question> Ғылыми мақаланың негізгі мәтініне, кестелеріне немесе графикалық материалдарына қысқаша толықтырулар, түсініктемелер мен түсініктемелер:
+<variantright> аңдатпа
+<question> Дереккөздегі негізгі ақпаратты, жаңа мәліметтерді, маңызды деректерді көрсететін құжат:
+<variantright> реферат
+<question> Ғылыми мақаланың мақсаты, мазмұны, түрі, нысаны және басқа да ерекшеліктері бойынша қысқаша сипаттамасы:
+<variantright> аңдатпа
+<question> Өз бетінше, жазбаша, ғылыми зерттеу, таңдалған тақырып бойынша қызықты сұрақтарды талдау және оларға жауап алу:
+<variantright> реферат
+<question> Мәселені тұжырымдау, оның өзектілігін анықтау, шешілуі тиіс аса маңызды міндеттермен байланысы, ғылымның немесе практикалық қызметтің белгілі бір саласын дамыту үшін маңыздылығы бөлімі:
+<variantright> кіріспе
+<question> Алынған нәтижелерді сыни талдау негізінде тұжырымдау:
+<variantright> қорытынды
+<question> Жазылған ғылыми жұмысқа сыни шолу:
+<variantright> рецензия
+<question> Ақпаратты тасымалдауға немесе сақтауға арналған арнайы жасалған әлем:
+<variantright> құжат
+<question> Зерттеулер, эксперименттер жүргізуге байланысты ғылыми сипаттағы жұмыс:
+<variantright> ғылыми-зерттеу жұмысы
+<question> Автордың зерттеушілік қызметінің нәтижелерін көрсететін жұмыс:
+<variantright> ғылыми мақала
+<question> Зерттеу үшін нақты тақырыпты таңдау негіздемесі
+<variantright> тақырыптың өзектілігі
+<question> Ғылыми мақаланың басқа авторлардың еңбектерінен айырмашылығы
+<variantright> зерттеудің жаңалығы
+<question> Жұмыстың қысқаша сипаттамасы
+<variantright> мақалаға аннотация
 `;
 
 const qaPairs = [];
